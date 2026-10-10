@@ -1,4 +1,4 @@
-Pixel Farming 2 is a 2D pixel-based farming game in development. The goal for Pixel Farming 2 is to build a farm on the moon and manage your resources to keep the colonists alive. The specific mechanics or resources are unknown since it's in very early development.
+Pixel Farming 2 is a 2D pixel-based farming game in development. The goal for Pixel Farming 2 is to build a farm on the moon and manage your resources to keep the colonists alive. The specific mechanics or resources are unknown since it's in very early development. Pixel Farming 2 is a sequel to Pixel Farming being developed to improve the game itself and make it more enjoyable to play.
 
 |Pixel Farming 2|        |
 |---------------|--------|
