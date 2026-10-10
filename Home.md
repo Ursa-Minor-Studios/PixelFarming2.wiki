@@ -25,3 +25,17 @@ Pixel Farming 2 will be completely free to play, however users can donate within
 Godot is being used for the scripting and implementing the artwork/music, Godot is basically where the entire game is coming together.
 
 Aseprite is being used to create the artwork.
+
+## Pixel Farming 2 vs Pixel Farming
+
+|Comparison          |Pixel Farming          |Pixel Farming 2  |
+|--------------------|-----------------------|-----------------|
+|Status              |Released (Discontinued)|In Development   |
+|Development Timeline|Sep. 2025-June 2026    |Oct 2026-PRESENT |
+|Platforms           |Web, Windows           |Web              |
+|Price               |Free, Donation         |Free, Donation   |
+|Orientation         |2D (Side-vew)          |2D (top-down view|
+|Game Engine         |Godot                  |Godot            |
+|Game Version        |1.0.0 (perminant)      |N/A              |
+|# Resources         |                       |                 |
+|# Buildings         |                       |                 |
